@@ -1,6 +1,6 @@
 # Welcome to the hello-world wiki!
 
-<img src = './title.jpg' width='80% height='80%'>
+<img src = './title.jpg' width='80%' height='80%'>
 
 ## 프로젝트 구성
 - Github workflow
