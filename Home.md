@@ -1,4 +1,4 @@
-# Welcome to the hello-world wiki!
+### Welcome to the hello-world wiki!
 
 <img src = './title.jpg' width='80%' height='80%'>
 
